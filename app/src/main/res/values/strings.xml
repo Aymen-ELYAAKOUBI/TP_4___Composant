@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">TP 4 - Composants Android</string>
+    <string name="exo1_title">Ex 1: Localisation</string>
+    <string name="exo2_title">Ex 2: Réseau &amp; API</string>
+    <string name="exo3_title">Ex 3: Contacts</string>
+    <string name="exo4_title">Ex 4: Bluetooth</string>
+
+    <!-- Exercice 1 -->
+    <string name="exo1_btn_get_location">Obtenir la localisation actuelle</string>
+    <string name="exo1_location_placeholder">Appuyez sur le bouton pour obtenir vos coordonnées de localisation (latitude, longitude).</string>
+
+    <!-- Exercice 2 -->
+    <string name="exo2_btn_download">Connexion &amp; Téléchargement</string>
+    <string name="exo2_status_placeholder">Appuyez sur le bouton pour vérifier la connexion et télécharger les données JSON.</string>
+
+    <!-- Exercice 3 -->
+    <string name="exo3_btn_load_contacts">Charger les contacts</string>
+    <string name="exo3_status_placeholder">Appuyez sur le bouton ou autorisez l’accès pour afficher les contacts.</string>
+    <string name="exo3_call">Appeler</string>
+
+    <!-- Exercice 4 -->
+    <string name="exo4_btn_enable_bt">Activer Bluetooth</string>
+    <string name="exo4_btn_scan_bt">Découvrir les appareils</string>
+    <string name="exo4_status_placeholder">Statut du Bluetooth et liste des appareils découverts à proximité.</string>
+</resources>
